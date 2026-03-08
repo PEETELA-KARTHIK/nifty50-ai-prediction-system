@@ -1,0 +1,55 @@
+# Environments (catch .env anywhere in the tree)
+**/.env
+.env.local
+.env.*.local
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend (Node / Next.js)
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.pnp.*
+frontend/.yarn/cache/
+frontend/.yarn/unplugged/
+frontend/.yarn/build-state.yml
+
+# Data & ML Models
+data/*.csv
+data/*.json
+data/*.db
+data/*.sqlite3
+*.db
+*.sqlite3
+models/*.pt
+models/*.pth
+models/*.pkl
+*.h5
+
+# OS & IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+logs/
+
+# Build and Dist
+build/
+dist/
